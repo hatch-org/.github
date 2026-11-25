@@ -20,6 +20,6 @@ Verify prompt accuracy with confidence intervals, run controlled experiments, re
 
 ## Links
 
-- 🏢 会社サイト / Corporate site: https://corp.hatchandco.cloud/
-- 📦 PromptProof 紹介ページ: https://corp.hatchandco.cloud/products/promptproof/
-- 📰 お知らせ / News: https://corp.hatchandco.cloud/news/
+- 🏢 会社サイト / Corporate site: https://www.hatchandco.dev/
+- 📦 PromptProof 紹介ページ: https://www.hatchandco.dev/products/promptproof/index.html
+- 📰 お知らせ / News: https://www.hatchandco.dev/news/index.html
